@@ -1,0 +1,31 @@
+.content[b-iptcl09512]{
+    display: flex;
+    justify-content: space-evenly;
+    gap: 20px;
+    align-items:flex-start;
+}
+.imgCar[b-iptcl09512]{
+
+    width: 50%;
+    height: 50%;
+    flex-grow: 1;
+    border-radius: 5%;
+}
+.lstButtuons[b-iptcl09512]{
+    flex-grow: 3;
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+ 
+}
+.lstButtuons button[b-iptcl09512]{
+
+}
+
+.imgCar img[b-iptcl09512]{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 5%;
+    
+}

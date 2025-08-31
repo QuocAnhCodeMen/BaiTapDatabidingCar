@@ -1,0 +1,39 @@
+﻿@page "/"
+
+<h1>Bài tập Blazor Change Car</h1>
+<div class="Container bg-white">
+    <div class="content">
+        <div class="imgCar">
+            <img src="@carImgUrl" alt="Hinh Xe">
+        </div>
+        
+        <div class="lstButtuons">
+            @* <button class="btn btn-danger">Red</button>
+            <button class="btn btn-info">Silver</button>
+            <button class="btn btn-dark">Black</button>
+            <button class="btn btn-secondary">Steel</button> *@
+            @foreach(var key in keyButtonValueImgUrl.Keys){
+                 <button class="btn btn-@key" @onclick="()=>ChangeImageUrl(keyButtonValueImgUrl[key])">@ButtonName(keyButtonValueImgUrl[key])</button>
+            }
+        </div>
+    </div>
+</div>
+
+@code{
+    private string carImgUrl = "img/red-car.jpg";
+    Dictionary<string, string> keyButtonValueImgUrl = new(){
+        ["danger"]="img/red-car.jpg",    
+        ["info"]="img/silver-car.jpg",    
+        ["dark"]="img/black-car.jpg",    
+        ["secondary"]="img/steel-car.jpg",    
+    };
+    private void ChangeImageUrl(string newImgUrl){
+        carImgUrl = newImgUrl;
+    }
+    private string ButtonName(string imgUrl){
+        return imgUrl.Split("-")[0].Split("/")[1].ToUpper();
+    }
+
+}
+
+

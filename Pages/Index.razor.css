@@ -1,0 +1,31 @@
+.content{
+    display: flex;
+    justify-content: space-evenly;
+    gap: 20px;
+    align-items:flex-start;
+}
+.imgCar{
+
+    width: 50%;
+    height: 50%;
+    flex-grow: 1;
+    border-radius: 5%;
+}
+.lstButtuons{
+    flex-grow: 3;
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+ 
+}
+.lstButtuons button{
+
+}
+
+.imgCar img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 5%;
+    
+}
